@@ -5,15 +5,20 @@
 - key: Interests
   value:
     - clean energy technology
+    - electricity market
     - energy policy
   typed: true
+- key: Projects
+  value:
+    - value: Personal
+      url: https://github.com/muzaffar-razak?tab=repositories
+    - value: Coursework
+      url: https://1drv.ms/f/c/50af6de891a01359/IgDWhRUH2e96SpIA-UN6Yp3YAa7GNHbYO7c3NF_F9sSvohc?e=hMRS0t
 - key: CV
   value: blank.pdf
   url: https://1drv.ms/b/c/50af6de891a01359/IQDYVaIcpOP3SqW3x1lHKEk6Ab_bVI61iuK-DSkD_jwVYZI?e=f418Mz
-- key: Locations
-  value:
-    - Kuala Lumpur
-    - Selangor
+- key: Location
+  value: Klang Valley
 - key: Email
   value: adam.abd-razak@outlook.my
   url: "mailto:adam.abd-razak@outlook.my"
